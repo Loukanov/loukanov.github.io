@@ -128,6 +128,37 @@ footer {
     padding: 35px 20px;
     border-top: 1px solid #285365;
 }
+
+html { scroll-behavior: smooth; }
+a { color: #8cdeea; }
+a:focus-visible { outline: 2px solid #71dce9; outline-offset: 5px; }
+.overview { margin: 0 0 42px; }
+.overview h2 { margin: 0 0 14px; font-size: 23px; }
+.metrics { background: #0d2233; border: 1px solid #285365; border-radius: 12px; padding: 26px; margin-bottom: 36px; }
+.metrics-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.metric { background: #102b3d; border: 1px solid #285365; border-radius: 8px; padding: 16px; text-align: center; }
+.metric strong { display: block; font-size: clamp(24px, 4vw, 38px); line-height: 1.3; color: #71dce9; font-variant-numeric: tabular-nums; }
+.metric span { color: #a9c6d6; font-size: 14px; }
+.metrics-bottom { margin-top: 18px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.metrics-bottom small, .overview-note { color: #a9c6d6; font-size: 13px; }
+.scholar-link { border: 1px solid #4cb9ca; border-radius: 6px; padding: 8px 14px; text-decoration: none; font-weight: bold; }
+.scholar-link:hover { background: #153747; }
+.phase-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.phase-link { display: flex; flex-direction: column; gap: 8px; padding: 20px; background: #102b3d; border: 1px solid #285365; border-radius: 9px; text-decoration: none; line-height: 1.45; }
+.phase-link:hover { border-color: #71dce9; background: #153747; }
+.phase-link .label { font-size: 12px; letter-spacing: 1.5px; color: #71dce9; }
+.phase-link strong { color: #e3f2f7; font-size: 17px; }
+.phase-link .dates { font-size: 13px; color: #a9c6d6; }
+.phase-link .count { margin-top: auto; padding-top: 10px; border-top: 1px solid #285365; color: #a9c6d6; font-size: 13px; }
+.parallel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.phase { scroll-margin-top: 20px; }
+.pending-phase { padding: 24px; background: #0d2233; border: 1px solid #285365; border-radius: 9px; margin-bottom: 18px; scroll-margin-top: 20px; }
+.pending-phase h2 { font-size: 21px; margin: 0 0 6px; }
+.pending-phase p { margin: 6px 0; color: #a9c6d6; }
+.back-top { display: inline-block; margin-top: 18px; font-size: 14px; }
+@media (max-width: 800px) { .phase-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 500px) { .phase-grid { grid-template-columns: 1fr; } .metrics { padding: 16px; } .metric { padding: 9px 5px; } .metric span { font-size: 11px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 
@@ -146,6 +177,87 @@ footer {
 </header>
 
 <main>
+<section class="overview" id="research-overview" aria-label="Research impact and publication navigation">
+<div class="metrics">
+<h2>Research Impact</h2>
+<div class="metrics-grid" aria-label="Google Scholar metrics">
+<div class="metric"><strong id="scholar-citations">1,156</strong><span>Citations</span></div>
+<div class="metric"><strong id="scholar-h-index">21</strong><span>h-index</span></div>
+<div class="metric"><strong id="scholar-i10-index">32</strong><span>i10-index</span></div>
+</div>
+<div class="metrics-bottom"><small id="scholar-date">Google Scholar snapshot: 30 December 2026</small>
+<a class="scholar-link" href="https://scholar.google.com/citations?user=wNyHVPIAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">View current Google Scholar profile ↗</a></div>
+</div>
+<h2>Explore My Research Evolution</h2>
+<p class="overview-note">Research phases overlap in time. Counts reflect the bibliographic entries currently listed on this website, not the total output of each research phase.</p>
+<div class="phase-grid">
+<a class="phase-link" href="#phase-1" data-count-target="phase-1">
+    <span class="label">Phase I</span>
+    <strong>Foundations of Molecular and Nanoscale Science</strong>
+    <span class="dates">2004–2012</span>
+    <span class="count" aria-live="polite">6 publications listed</span>
+</a>
+<a class="phase-link" href="#phase-2" data-count-target="phase-2">
+    <span class="label">Phase II</span>
+    <strong>Molecular Bioimaging and Biological Recognition</strong>
+    <span class="dates">2009–2018</span>
+    <span class="count" aria-live="polite">Bibliography forthcoming</span>
+</a>
+<a class="phase-link" href="#phase-3" data-count-target="phase-3">
+    <span class="label">Phase III</span>
+    <strong>Functional Nanoengineering and Bioinspired Catalysis</strong>
+    <span class="dates">2010–2020</span>
+    <span class="count" aria-live="polite">Bibliography forthcoming</span>
+</a>
+<a class="phase-link" href="#phase-4" data-count-target="phase-4">
+    <span class="label">Phase IV</span>
+    <strong>Programmable Nanomachines and Preclinical Cancer Theranostics</strong>
+    <span class="dates">2016–2023</span>
+    <span class="count" aria-live="polite">Bibliography forthcoming</span>
+</a>
+<a class="phase-link" href="#phase-5" data-count-target="phase-5">
+    <span class="label">Phase V</span>
+    <strong>Translational Nanomedicine and Immune Cell Engineering</strong>
+    <span class="dates">2024–Present</span>
+    <span class="count" aria-live="polite">Bibliography forthcoming</span>
+</a>
+<a class="phase-link" href="#phase-6" data-count-target="phase-6">
+    <span class="label">Phase VI</span>
+    <strong>AI-Driven Precision Nano-Oncology and Personalised Medicine</strong>
+    <span class="dates">2025–Present</span>
+    <span class="count" aria-live="polite">Bibliography forthcoming</span>
+</a></div>
+<h2 style="margin-top:32px">Parallel Research & Academic Contributions</h2>
+<div class="phase-grid parallel-grid"><a class="phase-link" href="#environment" data-count-target="environment">
+    
+    <strong>Environmental Nanotechnology &amp; Sustainable Technologies</strong>
+    
+    <span class="count" aria-live="polite">Bibliography forthcoming</span>
+</a>
+<a class="phase-link" href="#genetics" data-count-target="genetics">
+    
+    <strong>Medical Genetics &amp; Molecular Diagnostics</strong>
+    
+    <span class="count" aria-live="polite">Bibliography forthcoming</span>
+</a>
+<a class="phase-link" href="#interdisciplinary" data-count-target="interdisciplinary">
+    
+    <strong>Technology Policy &amp; Interdisciplinary Research</strong>
+    
+    <span class="count" aria-live="polite">Bibliography forthcoming</span>
+</a>
+<a class="phase-link" href="#books" data-count-target="books">
+    
+    <strong>Books &amp; Academic Textbooks</strong>
+    
+    <span class="count" aria-live="polite">Bibliography forthcoming</span>
+</a>
+<a class="phase-link" href="#conferences" data-count-target="conferences">
+    
+    <strong>International Conference Contributions</strong>
+    
+    <span class="count" aria-live="polite">Bibliography forthcoming</span>
+</a></div></section>
 
 <section class="phase" id="phase-1">
 
@@ -191,6 +303,7 @@ footer {
     </p>
 
     <h3>Scientific Publications</h3>
+    <p class="overview-note" data-phase-count>6 publications listed</p>
 
     <h3>2004</h3>
 
@@ -298,9 +411,69 @@ footer {
         structure–property relationships.
     </div>
 
+    <a class="back-top" href="#research-overview">↑ Back to research overview</a>
 </section>
 
-<!-- FUTURE RESEARCH PHASES WILL BE ADDED HERE -->
+<section class="pending-phase" id="phase-2">
+    <h2>Phase II — Molecular Bioimaging and Biological Recognition</h2>
+    <p class="period">2009–2018</p>
+    <p>Bibliography forthcoming.</p>
+    <a class="back-top" href="#research-overview">↑ Back to research overview</a>
+</section>
+<section class="pending-phase" id="phase-3">
+    <h2>Phase III — Functional Nanoengineering and Bioinspired Catalysis</h2>
+    <p class="period">2010–2020</p>
+    <p>Bibliography forthcoming.</p>
+    <a class="back-top" href="#research-overview">↑ Back to research overview</a>
+</section>
+<section class="pending-phase" id="phase-4">
+    <h2>Phase IV — Programmable Nanomachines and Preclinical Cancer Theranostics</h2>
+    <p class="period">2016–2023</p>
+    <p>Bibliography forthcoming.</p>
+    <a class="back-top" href="#research-overview">↑ Back to research overview</a>
+</section>
+<section class="pending-phase" id="phase-5">
+    <h2>Phase V — Translational Nanomedicine and Immune Cell Engineering</h2>
+    <p class="period">2024–Present</p>
+    <p>Bibliography forthcoming.</p>
+    <a class="back-top" href="#research-overview">↑ Back to research overview</a>
+</section>
+<section class="pending-phase" id="phase-6">
+    <h2>Phase VI — AI-Driven Precision Nano-Oncology and Personalised Medicine</h2>
+    <p class="period">2025–Present</p>
+    <p>Bibliography forthcoming.</p>
+    <a class="back-top" href="#research-overview">↑ Back to research overview</a>
+</section>
+<section class="pending-phase" id="environment">
+    <h2>Environmental Nanotechnology &amp; Sustainable Technologies</h2>
+    
+    <p>Bibliography forthcoming.</p>
+    <a class="back-top" href="#research-overview">↑ Back to research overview</a>
+</section>
+<section class="pending-phase" id="genetics">
+    <h2>Medical Genetics &amp; Molecular Diagnostics</h2>
+    
+    <p>Bibliography forthcoming.</p>
+    <a class="back-top" href="#research-overview">↑ Back to research overview</a>
+</section>
+<section class="pending-phase" id="interdisciplinary">
+    <h2>Technology Policy &amp; Interdisciplinary Research</h2>
+    
+    <p>Bibliography forthcoming.</p>
+    <a class="back-top" href="#research-overview">↑ Back to research overview</a>
+</section>
+<section class="pending-phase" id="books">
+    <h2>Books &amp; Academic Textbooks</h2>
+    
+    <p>Bibliography forthcoming.</p>
+    <a class="back-top" href="#research-overview">↑ Back to research overview</a>
+</section>
+<section class="pending-phase" id="conferences">
+    <h2>International Conference Contributions</h2>
+    
+    <p>Bibliography forthcoming.</p>
+    <a class="back-top" href="#research-overview">↑ Back to research overview</a>
+</section>
 
 </main>
 
@@ -310,5 +483,41 @@ footer {
     Engineering Therapeutic Intelligence at the Nanoscale
 </footer>
 
+<script>
+/* Counts are derived from publication entries in each section. */
+function updatePublicationCounts() {
+    document.querySelectorAll('[data-count-target]').forEach(link => {
+        const section = document.getElementById(link.dataset.countTarget);
+        const count = section ? section.querySelectorAll('article.publication').length : 0;
+        link.querySelector('.count').textContent = count
+            ? count + (count === 1 ? ' publication listed' : ' publications listed')
+            : 'Bibliography forthcoming';
+    });
+    document.querySelectorAll('section.phase').forEach(section => {
+        const badge = section.querySelector('[data-phase-count]');
+        if (badge) badge.textContent = section.querySelectorAll('article.publication').length + ' publications listed';
+    });
+}
+updatePublicationCounts();
+/* Optional future integration: a separately maintained JSON file can update the
+   dated snapshot. The visible fallback remains if no valid data is available. */
+async function loadScholarSnapshot() {
+    try {
+        const response = await fetch('scholar-metrics.json', {cache: 'no-cache'});
+        if (!response.ok) return;
+        const data = await response.json();
+        if (![data.citations, data.h_index, data.i10_index].every(n => Number.isSafeInteger(n) && n >= 0)) return;
+        if (typeof data.updated !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(data.updated) || data.updated < '2026-12-30') return;
+        const date = new Date(data.updated + 'T00:00:00Z');
+        if (Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== data.updated) return;
+        document.getElementById('scholar-citations').textContent = data.citations.toLocaleString('en-US');
+        document.getElementById('scholar-h-index').textContent = data.h_index;
+        document.getElementById('scholar-i10-index').textContent = data.i10_index;
+        document.getElementById('scholar-date').textContent = 'Google Scholar snapshot: ' + date.toLocaleDateString('en-GB', {day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+    } catch (_) { /* Keep last embedded snapshot. */ }
+}
+// The JSON integration will be enabled when a reliable update source is configured.
+// loadScholarSnapshot();
+</script>
 </body>
 </html>
