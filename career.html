@@ -90,6 +90,14 @@ p{color:#c9dbe7;margin:8px 0}
 footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064;font-size:13px}
 @media(max-width:700px){nav div{gap:14px}.intro{grid-template-columns:1fr 90px;gap:16px;padding:32px 0 24px}.appointment{grid-template-columns:1fr;gap:8px;padding:19px}.timeline li{padding-left:26px}main{padding:0 18px 36px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.appointment.illustrated{grid-template-columns:minmax(0,34%) minmax(0,1fr);align-items:center;gap:24px}
+.campus-photo{margin:0;min-width:0;aspect-ratio:3/2;overflow:hidden;border:1px solid #34788c;border-radius:9px;background:#071520}
+.campus-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.appointment-body{min-width:0}
+.appointment-body .appointment-date{padding:0;margin-bottom:8px}
+@media(max-width:700px){.appointment.illustrated{grid-template-columns:1fr;gap:16px}.campus-photo{max-width:560px}.appointment-body{padding-bottom:3px}}
+
 </style>
 </head>
 <body>
@@ -102,7 +110,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <img class="portrait" src="portrait.webp" alt="Portrait of Alexandre Loukanov" width="140">
 </section>
 <div class="jump-links" aria-label="Career sections"><a href="#employment">Academic Employment</a><a href="#visiting">Visiting &amp; Adjunct Appointments</a><a href="#collaboration">International Collaboration</a></div>
-<section class="career-section" id="employment"><h2>Academic Employment</h2><ol class="timeline" aria-label="Academic Employment"><li><article class="appointment current">
+<section class="career-section" id="employment"><h2>Academic Employment</h2><ol class="timeline" aria-label="Academic Employment"><li><article class="appointment current illustrated"><figure class="campus-photo"><img src="career-gunma.webp" alt="The National Institute of Technology, Gunma College campus or building" width="900" height="600" loading="lazy" decoding="async"></figure><div class="appointment-body">
 <div class="appointment-date"><time datetime="2021-04">April 2021</time> – Present</div>
 <div class="appointment-info">
 <h3>Lecturer</h3>
@@ -110,7 +118,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <p class="institution">The National Institute of Technology, Gunma College</p>
 <p class="location">Japan</p>
 <a class="record" href="https://researchmap.jp/www.mgu.bg/research_experience/31441836">Researchmap record</a>
-</div></article></li><li><article class="appointment current">
+</div></div></article></li><li><article class="appointment current illustrated"><figure class="campus-photo"><img src="career-umg.webp" alt="University of Mining and Geology “St. Ivan Rilski” campus or building" width="900" height="600" loading="lazy" decoding="async"></figure><div class="appointment-body">
 <div class="appointment-date"><time datetime="2021-02">February 2021</time> – Present</div>
 <div class="appointment-info">
 <h3>Professor</h3>
@@ -118,7 +126,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <p class="institution">University of Mining and Geology “St. Ivan Rilski”</p>
 <p class="location">Bulgaria</p>
 <a class="record" href="https://researchmap.jp/www.mgu.bg/research_experience/54705097">Researchmap record</a>
-</div></article></li><li><article class="appointment">
+</div></div></article></li><li><article class="appointment illustrated"><figure class="campus-photo"><img src="career-saitama.webp" alt="Saitama University campus or building" width="900" height="600" loading="lazy" decoding="async"></figure><div class="appointment-body">
 <div class="appointment-date"><time datetime="2014-10">October 2014</time> – <time datetime="2021-03">March 2021</time></div>
 <div class="appointment-info">
 <h3>Associate Professor</h3>
@@ -126,7 +134,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <p class="institution">Saitama University</p>
 <p class="location">Japan</p>
 <a class="record" href="https://researchmap.jp/www.mgu.bg/research_experience/31441768">Researchmap record</a>
-</div></article></li><li><article class="appointment">
+</div></div></article></li><li><article class="appointment illustrated"><figure class="campus-photo"><img src="career-umg.webp" alt="University of Mining and Geology “St. Ivan Rilski” campus or building" width="900" height="600" loading="lazy" decoding="async"></figure><div class="appointment-body">
 <div class="appointment-date"><time datetime="2012-10">October 2012</time> – <time datetime="2021-03">March 2021</time></div>
 <div class="appointment-info">
 <h3>Associate Professor</h3>
@@ -134,7 +142,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <p class="institution">University of Mining and Geology “St. Ivan Rilski”</p>
 <p class="location">Bulgaria</p>
 <a class="record" href="https://researchmap.jp/www.mgu.bg/research_experience/31441349">Researchmap record</a>
-</div></article></li><li><article class="appointment">
+</div></div></article></li><li><article class="appointment illustrated"><figure class="campus-photo"><img src="career-umg.webp" alt="University of Mining and Geology “St. Ivan Rilski” campus or building" width="900" height="600" loading="lazy" decoding="async"></figure><div class="appointment-body">
 <div class="appointment-date"><time datetime="2009-10">October 2009</time> – <time datetime="2012-09">September 2012</time></div>
 <div class="appointment-info">
 <h3>Assistant Professor</h3>
@@ -142,7 +150,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <p class="institution">University of Mining and Geology “St. Ivan Rilski”</p>
 <p class="location">Bulgaria</p>
 <a class="record" href="https://researchmap.jp/www.mgu.bg/research_experience/31441325">Researchmap record</a>
-</div></article></li><li><article class="appointment">
+</div></div></article></li><li><article class="appointment illustrated"><figure class="campus-photo"><img src="career-sofia.webp" alt="Sofia University “St. Kliment Ohridski” campus or building" width="900" height="600" loading="lazy" decoding="async"></figure><div class="appointment-body">
 <div class="appointment-date"><time datetime="2009-04">April 2009</time> – <time datetime="2009-09">September 2009</time></div>
 <div class="appointment-info">
 <h3>Postdoctoral Researcher</h3>
@@ -150,7 +158,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <p class="institution">Sofia University “St. Kliment Ohridski”</p>
 <p class="location">Bulgaria</p>
 
-</div></article></li><li><article class="appointment">
+</div></div></article></li><li><article class="appointment illustrated"><figure class="campus-photo"><img src="career-nips.webp" alt="National Institute for Physiological Sciences campus or building" width="900" height="600" loading="lazy" decoding="async"></figure><div class="appointment-body">
 <div class="appointment-date"><time datetime="2005-10">October 2005</time> – <time datetime="2007-08">August 2007</time></div>
 <div class="appointment-info">
 <h3>Research Assistant</h3>
@@ -158,7 +166,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <p class="institution">National Institute for Physiological Sciences</p>
 <p class="location">Japan</p>
 <a class="record" href="https://researchmap.jp/www.mgu.bg/research_experience/31441306">Researchmap record</a>
-</div></article></li></ol></section><section class="career-section" id="visiting"><h2>Visiting &amp; Adjunct Appointments</h2><ol class="timeline" aria-label="Visiting &amp; Adjunct Appointments"><li><article class="appointment">
+</div></div></article></li></ol></section><section class="career-section" id="visiting"><h2>Visiting &amp; Adjunct Appointments</h2><ol class="timeline" aria-label="Visiting &amp; Adjunct Appointments"><li><article class="appointment illustrated"><figure class="campus-photo"><img src="career-tohoku.webp" alt="Tohoku University campus or building" width="900" height="600" loading="lazy" decoding="async"></figure><div class="appointment-body">
 <div class="appointment-date"><time datetime="2025-12">December 2025</time></div>
 <div class="appointment-info">
 <h3>Visiting Professor</h3>
@@ -166,7 +174,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <p class="institution">Tohoku University</p>
 <p class="location">Japan</p>
 
-</div></article></li><li><article class="appointment">
+</div></div></article></li><li><article class="appointment illustrated"><figure class="campus-photo"><img src="career-suny.webp" alt="SUNY Upstate Medical University, State University of New York campus or building" width="900" height="600" loading="lazy" decoding="async"></figure><div class="appointment-body">
 <div class="appointment-date"><time datetime="2018-03">March 2018</time> – <time datetime="2021-03">March 2021</time></div>
 <div class="appointment-info">
 <h3>Adjunct Professor</h3>
@@ -174,7 +182,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <p class="institution">SUNY Upstate Medical University, State University of New York</p>
 <p class="location">USA</p>
 <a class="record" href="https://researchmap.jp/www.mgu.bg/research_experience/31441788">Researchmap record</a>
-</div></article></li><li><article class="appointment">
+</div></div></article></li><li><article class="appointment illustrated"><figure class="campus-photo"><img src="career-uams.webp" alt="University of Arkansas for Medical Sciences campus or building" width="900" height="600" loading="lazy" decoding="async"></figure><div class="appointment-body">
 <div class="appointment-date"><time datetime="2016-04">April 2016</time> – <time datetime="2017-03">March 2017</time></div>
 <div class="appointment-info">
 <h3>Adjunct Professor</h3>
@@ -182,7 +190,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <p class="institution">University of Arkansas for Medical Sciences</p>
 <p class="location">USA</p>
 <a class="record" href="https://researchmap.jp/www.mgu.bg/research_experience/54397073">Researchmap record</a>
-</div></article></li><li><article class="appointment">
+</div></div></article></li><li><article class="appointment illustrated"><figure class="campus-photo"><img src="career-berkeley.webp" alt="Lawrence Berkeley National Laboratory (University of California) campus or building" width="900" height="600" loading="lazy" decoding="async"></figure><div class="appointment-body">
 <div class="appointment-date"><time datetime="2008-11">November 2008</time> – <time datetime="2008-12">December 2008</time></div>
 <div class="appointment-info">
 <h3>Visiting Researcher</h3>
@@ -190,7 +198,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <p class="institution">Lawrence Berkeley National Laboratory (University of California)</p>
 <p class="location">USA</p>
 
-</div></article></li></ol></section><section class="career-section" id="collaboration"><h2>International Research Collaboration</h2><ol class="timeline" aria-label="International Research Collaboration"><li><article class="appointment current">
+</div></div></article></li></ol></section><section class="career-section" id="collaboration"><h2>International Research Collaboration</h2><ol class="timeline" aria-label="International Research Collaboration"><li><article class="appointment current illustrated"><figure class="campus-photo"><img src="career-lilicar.webp" alt="Fundación Valle del Lili campus, Cali, Colombia" width="900" height="600" loading="lazy" decoding="async"></figure><div class="appointment-body">
 <div class="appointment-date"><time datetime="2024-04">April 2024</time> – Present</div>
 <div class="appointment-info">
 <h3>Collaborating Researcher and Committee Member</h3>
@@ -198,7 +206,7 @@ footer{text-align:center;padding:28px;color:#a2bccd;border-top:1px solid #235064
 <p class="institution">Fundación Valle del Lili and Universidad Icesi</p>
 <p class="location">Cali, Colombia</p>
 
-</div></article></li></ol></section>
+</div></div></article></li></ol></section>
 <div class="related"><a href="education.html">Education &amp; Academic Qualifications</a><a href="https://researchmap.jp/www.mgu.bg">Researchmap profile</a><a href="https://orcid.org/0000-0002-5029-7354">ORCID profile</a><a href="./">Return to Home</a></div>
 </main>
 <footer>© 2026 Alexandre Loukanov | Precision Nano-Oncology</footer>
